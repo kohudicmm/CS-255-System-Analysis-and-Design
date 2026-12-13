@@ -1,9 +1,6 @@
 # CS-255-System-Analysis-and-Design
 SNHU CS 255 – System Analysis and Design Portfolio
-Student: Matthew Kohudic
-University: Southern New Hampshire University
-Program: Bachelor of Science in Computer Science
-Course: CS 255 – System Analysis and Design
+
 
 Overview
 
